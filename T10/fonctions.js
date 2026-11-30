@@ -28,4 +28,4 @@ let noteMax = trouverMaximum(notes);
 
 console.log("=== BILAN DE CLASSE ===");
 console.log("Moyenne : " + moyenne + " / 20");
-console.log("Meilleure note : " + noteMax + " / 20");
+console.log("Meilleure note : " + noteMax + " / 20"); 
